@@ -1,0 +1,29 @@
+# Dependencies
+node_modules/
+
+# Environment (never commit credentials)
+.env
+.env.*
+!.env.example
+client/.env.local
+server/.env.local
+
+# Build output
+client/dist/
+dist/
+
+# Logs
+*.log
+npm-debug.log*
+logs/
+
+# Tooling / OS
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+coverage/
+
+# Local verification artifacts
+tmp-shots/
+vibe_images/
